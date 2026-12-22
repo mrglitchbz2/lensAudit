@@ -1,0 +1,6 @@
+{
+  "name": "LensAudit",
+  "description": "Passive Web2 & Web3 static security audit workbench and downloadable Manifest V3 Chrome extension for analyzing HTML, CSS, JavaScript, assets, endpoints, third-party dependencies, and security misconfigurations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
